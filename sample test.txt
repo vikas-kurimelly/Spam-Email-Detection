@@ -1,0 +1,14 @@
+Spam Emails
+Congratulations! You've won a $1,000 gift card. Click the link to claim your prize now!
+URGENT: Your bank account has been compromised! Verify your details immediately by clicking here.
+Exclusive offer just for you! Get 90% off on all products. Hurry, limited time only!
+Dear user, your email will be deactivated soon. Confirm your login details to continue using our service.
+Work from home and earn $5,000 per week! Sign up now and start making money today.
+
+
+Ham Emails
+Hey John, are we still meeting for lunch at 2 PM today?
+Dear customer, your electricity bill for this month is attached. Please make the payment before the due date.
+Reminder: Your doctor's appointment is scheduled for March 5th at 10 AM.
+Hi Sarah, I have attached the project report for your review. Let me know if you need any changes.
+Your Amazon order #12345 has been shipped and will be delivered on Tuesday.
